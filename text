@@ -1,0 +1,3 @@
+pip install numpy pandas matplotlib scikit-learn xgboost
+
+git init
